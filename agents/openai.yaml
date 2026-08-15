@@ -1,0 +1,8 @@
+interface:
+  display_name: "QBR"
+  short_description: "Prepare internal sales QBRs and customer business reviews"
+  brand_color: "#67D8B8"
+  default_prompt: "Use $qbr to prepare an internal sales QBR or customer business review with a scorecard, hard questions, talk track, and action plan."
+
+policy:
+  allow_implicit_invocation: true
