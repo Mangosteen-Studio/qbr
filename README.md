@@ -35,7 +35,7 @@ The skill starts with a mode router:
 1. **Internal Sales QBR** - pressure-tests quarter performance, pipeline, forecast quality, account focus, wins, misses, manager questions, and the next-quarter plan.
 2. **Customer Business Review** - pressure-tests customer value, adoption, health, risk, stakeholders, renewal or expansion readiness, QBR narrative, agenda, and follow-up.
 
-The default public lead-magnet use case is Internal Sales QBR because it gives AEs immediate value before a manager review.
+The default public use case is Internal Sales QBR because it gives AEs immediate value before a manager review: a clearer quarter story, cleaner pipeline truth, harder self-assessment, and a next-quarter plan they can defend.
 
 ---
 

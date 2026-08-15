@@ -17,7 +17,7 @@ description: Build internal sales QBRs and customer business reviews for account
 >
 > **How to use it:** Paste this file into Claude, ChatGPT, Gemini, Grok, Codex, Cursor, Claude Code, Gemini CLI, or another capable AI tool. Then say: *"Run QBR for [rep/team/customer]."* The AI will ask one question at a time, pressure-test the story, and produce the right QBR Brief.
 >
-> **Default mode:** Internal Sales QBR. That is the strongest lead-magnet use case because sellers need a sharper way to explain the quarter, defend the pipeline, and walk into a manager review with a real plan.
+> **Default mode:** Internal Sales QBR. Use this when a seller needs a sharper way to explain the quarter, defend the pipeline, surface the real risks, and walk into a manager review with a clear next-quarter plan.
 
 ---
 
